@@ -1,2 +1,3 @@
+# Python bytecode never ships in the entry
 __pycache__/
 *.pyc
